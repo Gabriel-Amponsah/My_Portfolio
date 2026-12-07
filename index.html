@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Amponsah Addai  | Personal Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Introduces the portfolio owner and their focus. -->
+  <header>
+    <h1>Gabriel Amponsah Addai</h1>
+    <p>A curious creator building useful, thoughtful experiences.</p>
+    <img src="profile-photo-retouched.jpg" alt="picture
+    of me" width="200" height="200">
+      
+  </header>
+
+  <!-- Lets visitors jump directly to each portfolio section. -->
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Shares a short introduction and background. -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I’m Gabriel Amponsah Addai, a thoughtful problem-solver who enjoys turning ideas into clear, useful work.</p>
+      <p>I like learning how things work, collaborating with others, and paying attention to the details that make a project welcoming and easy to use.</p>
+      <p>When I’m not working on a new idea, I’m usually reading, exploring, or making time for friends and family.</p>
+    </section>
+
+    <!-- Lists areas of knowledge and experience. -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Communication and collaboration</li>
+        <li>Research and problem-solving</li>
+        <li>Writing and documentation</li>
+        <li>Project planning</li>
+        <li>HTML fundamentals</li>
+      </ul>
+    </section>
+
+    <!-- Highlights three sample projects and links to their details. -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article id="project-community">
+        <h3>Gabbys Kitchen</h3>
+        <p>Enjoy traditional Ghanaian cuisine made with quality ingredients and a passion for authentic flavor.</p>
+        <p><a href="#contact">Contact me about Gabbys Kitchen</a></p>
+      </article>
+
+      <article id="project-reading">
+        <h3>Gabbys Auto Cars</h3>
+        <p>Explore handpicked vehicles sourced from trusted suppliers in the USA and Japan.</p>
+        <p><a href="#contact">Contact me about Gabbys Auto Cars</a></p>
+      </article>
+
+      <article id="project-garden">
+        <h3>Mama Tee & Papa Stationaries</h3>
+        <p>Find best-selling books at affordable prices from Mama Tee &amp; Papa Stationaries.</p>
+        <p><a href="#contact">Contact me about Mama Tee &amp; Papa Stationaries</a></p>
+      </article>
+    </section>
+
+    <!-- Shows an example education history in a structured table. -->
+    <section id="education">
+      <h2>Education</h2>
+      <table border="">
+        <caption>Education and learning</caption>
+        <thead>
+          <tr>
+            <th scope="col">Program</th>
+            <th scope="col">Institution</th>
+            <th scope="col">Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Information Technology Education</td>
+            <td>USTED </td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>Independent Learning</td>
+            <td>Online courses and personal projects</td>
+            <td>Ongoing</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Provides a labeled form for visitors who want to get in touch. -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a question or an idea to share? Send me a message.</p>
+      <form action="mailto:amponsahgraphics.com" method="post">
+        <p>
+          <label for="contact-name">Name</label><br>
+          <input type="text" id="contact-name" name="name" placeholder="enter your name" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="contact-email">Email</label><br>
+          <input type="email" id="contact-email" name="email" placeholder="enter your email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="contact-message">Message</label><br>
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </p>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Ends the page with a copyright notice. -->
+  <footer>
+    <p>&copy; 2026 Gabriel Amponsah Addai. All rights reserved.</p>
+  </footer>
+</body>
+</html>
